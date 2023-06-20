@@ -1,11 +1,5 @@
 Welcome to the excel wiki!
 You want to learn Excel?
-I have curated a free Excel course for you.
-
-Telegram Channel (Free Resource) :- [telegram.me/notesgallery1](http://telegram.me/notesgallery1)
-FREE Excel PDF - [telegram.me/CodingBugs](http://telegram.me/CodingBugs)
-
-24 Free lessons to make you better at Excel than 90% of the people.
 
 1. Excel and PowerQuery (Presentation) https://lnkd.in/eyx2Hg3a
 
@@ -54,3 +48,5 @@ FREE Excel PDF - [telegram.me/CodingBugs](http://telegram.me/CodingBugs)
 23. Excel Shortcut keys https://lnkd.in/dggWZUKi & https://lnkd.in/dUc3FbGh
 
 24. Excel Avanced Ultimate Guide https://lnkd.in/dNbrmYCN
+
+fore more update follow https://batooldigital.com/
